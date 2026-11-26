@@ -3,6 +3,19 @@
   "feed_since": "",
   "items": [
     {
+      "slug": "xloop26-dart-best-paper",
+      "date": "2026-11-15",
+      "category": "awards",
+      "title": "DART wins the Best Paper Award at XLOOP 2026",
+      "summary": "A digital twin is only useful if it keeps pace with the system it mirrors, and computational fluid dynamics rarely does. DART is a machine-learning-accelerated surrogate that brings CFD within reach of real-time digital twins. The paper received the Best Paper Award at XLOOP 2026, the 8th Annual Workshop on Extreme-Scale Experiment-in-the-Loop Computing, held with SC26 in Chicago. The program committee selects the award during review. Congratulations to Shunyu Yao and K. Todd Lowe. #SC26 #XLOOP #DigitalTwins #CFD #HPC #VirginiaTech",
+      "links": [
+        {
+          "label": "XLOOP 2026",
+          "url": "https://wordpress.cels.anl.gov/xloop-2026/"
+        }
+      ]
+    },
+    {
       "slug": "inlg26-cai-dllm",
       "date": "2026-08-15",
       "category": "papers",

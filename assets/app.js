@@ -401,6 +401,7 @@ async function renderPublications() {
         <div class="t">${p.url ? `<a href="${esc(p.url)}">${esc(p.title)}</a>` : esc(p.title)}</div>
         <div class="a">${esc(p.authors)}</div>
         <div class="v">${esc(p.venue)}${p.topic && topics[p.topic] ? ` &middot; ${esc(topics[p.topic])}` : ''}</div>
+        ${p.award ? `<div class="aw">${esc(p.award)}</div>` : ''}
       </div>`;
     }
     return out;

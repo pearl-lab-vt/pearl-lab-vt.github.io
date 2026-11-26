@@ -258,6 +258,7 @@ section:last-of-type { border-bottom: 0; }
 .pub .t { font-weight: 600; color: var(--ink); }
 .pub .a { font-size: .9rem; color: var(--body); }
 .pub .v { font-size: .88rem; color: var(--muted); font-style: italic; }
+.pub .aw { font-size: .85rem; font-weight: 600; color: var(--maroon); margin-top: 2px; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
 .filters button {

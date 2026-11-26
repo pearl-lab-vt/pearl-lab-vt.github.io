@@ -44,7 +44,8 @@
       "year": 2026,
       "type": "workshop",
       "topic": "agentic-hpc",
-      "url": "https://wordpress.cels.anl.gov/xloop-2026/"
+      "url": "https://wordpress.cels.anl.gov/xloop-2026/",
+      "award": "Best Paper Award"
     },
     {
       "title": "CAI-dLLM: Convergence Aware Inference for Diffusion Language Models",
